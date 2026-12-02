@@ -94,5 +94,3 @@ To redeem it on your phone, open the Muse app and go to Settings > Redeem token.
 
 I believe I have only scratched the surface of what Muse (or any of these Personal Agents) is capable of. I'd love to hear your ideas and some of the cool things you've done.
 
-Regards,
-Mike
