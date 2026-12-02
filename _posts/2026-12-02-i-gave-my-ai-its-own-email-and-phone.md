@@ -15,6 +15,8 @@ published: true
 
 By now, you probably know that I'm super bullish on all things AI. As I said a week or so ago, I haven't had this much fun in decades. That was about coding, but what about non-coding tasks? That's what Personal Agents are for.
 
+<!--more-->
+
 If you haven't played with Personal Agents yet, you're missing out. If you don't know what a Personal Agent is, here is a brief summary:
 
 **Chatbots:** You ask questions and get answers, sometimes lengthy ones. Some can access the internet to get up-to-date information.
@@ -27,7 +29,6 @@ Some of the best-known Personal Agents right now are xAI's Grok Bot, OpenAI's do
 
 First of all, I was blown away by how much use the free tier gets you. Usage resets weekly, and I've only run out of usage tokens once, during my family history work, which I'll describe later. Full disclosure: I've also picked up some bonus tokens along the way (see the offer at the end), so a brand-new free account running marathon jobs might hit the limit sooner than I have.
 
-<!--more-->
 
 Here are some of the things I've been using it for:
 
